@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  # Every Monday, so a change of the keywords in Koji fails a check here.
+  schedule:
+    - cron: '17 6 * * 1'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: koji-language/koji
+          path: koji
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - run: pip install pytest .
+      - run: pytest
+        env:
+          KOJI_SOURCE: koji
