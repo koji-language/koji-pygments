@@ -32,7 +32,8 @@ class KojiLexer(RegexLexer):
     flags = re.MULTILINE
 
     # Keywords: the set `keywords` of compiler/lexer.kj in
-    # https://github.com/koji-language/koji (version 0.7.0).
+    # https://github.com/koji-language/koji. tests/test_sync.py checks that
+    # they stay the same.
     # 'var', 'const' and 'let' are reserved there to point to 'mut' and 'immut'.
     keywords = (
         'var', 'const', 'let', 'immut', 'mut', 'take', 'type', 'interface',

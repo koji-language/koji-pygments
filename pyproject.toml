@@ -17,3 +17,6 @@ Homepage = "https://koji-lang.dev"
 
 [project.entry-points."pygments.lexers"]
 koji = "pygments_koji:KojiLexer"
+
+[tool.setuptools]
+packages = ["pygments_koji"]
