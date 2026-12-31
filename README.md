@@ -3,7 +3,7 @@
 A [Pygments](https://pygments.org) lexer for [Koji](https://koji-lang.dev), installed as a plugin.
 
 ```sh
-pip install .
+pip install pygments-koji
 pygmentize -l koji file.kj
 ```
 
