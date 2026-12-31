@@ -6,6 +6,10 @@ on:
   push:
     tags: ['v*']
 
+# Each job asks for more where it needs it.
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-24.04
