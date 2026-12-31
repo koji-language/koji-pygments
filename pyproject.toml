@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,7 +7,8 @@ name = "pygments-koji"
 version = "0.1.0"
 description = "Pygments lexer for the Koji programming language"
 readme = "README.md"
-license = { text = "BSD-2-Clause" }
+license = "BSD-2-Clause"
+license-files = ["LICENSE"]
 authors = [{ name = "Felipe Coletti" }]
 requires-python = ">=3.9"
 dependencies = ["Pygments>=2.0"]
